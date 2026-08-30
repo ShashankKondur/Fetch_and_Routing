@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/Fetch_and_Routing/static/css/main.ead6c1d4.chunk.css",
+    "main.js": "/Fetch_and_Routing/static/js/main.eb79dbe6.chunk.js",
+    "main.js.map": "/Fetch_and_Routing/static/js/main.eb79dbe6.chunk.js.map",
+    "runtime-main.js": "/Fetch_and_Routing/static/js/runtime-main.6ed63842.js",
+    "runtime-main.js.map": "/Fetch_and_Routing/static/js/runtime-main.6ed63842.js.map",
+    "static/css/2.d4b4a7d5.chunk.css": "/Fetch_and_Routing/static/css/2.d4b4a7d5.chunk.css",
+    "static/js/2.92aa125e.chunk.js": "/Fetch_and_Routing/static/js/2.92aa125e.chunk.js",
+    "static/js/2.92aa125e.chunk.js.map": "/Fetch_and_Routing/static/js/2.92aa125e.chunk.js.map",
+    "index.html": "/Fetch_and_Routing/index.html",
+    "static/css/2.d4b4a7d5.chunk.css.map": "/Fetch_and_Routing/static/css/2.d4b4a7d5.chunk.css.map",
+    "static/css/main.ead6c1d4.chunk.css.map": "/Fetch_and_Routing/static/css/main.ead6c1d4.chunk.css.map",
+    "static/js/2.92aa125e.chunk.js.LICENSE.txt": "/Fetch_and_Routing/static/js/2.92aa125e.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.6ed63842.js",
+    "static/css/2.d4b4a7d5.chunk.css",
+    "static/js/2.92aa125e.chunk.js",
+    "static/css/main.ead6c1d4.chunk.css",
+    "static/js/main.eb79dbe6.chunk.js"
+  ]
+}
