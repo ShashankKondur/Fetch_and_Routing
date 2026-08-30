@@ -1,0 +1,34 @@
+.blog-item-container {
+  height: 300px;
+  width: 800px;
+  border: 2px solid black;
+  border-radius: 5px;
+  padding: 20px;
+  margin: 14px;
+  display: flex;
+  align-items: center;
+  font-family: 'Roboto';
+}
+
+.link-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.imageUrl {
+  height: 250px;
+  width: 300px;
+  margin: 20px;
+}
+
+.img-container {
+  display: flex;
+  align-items: center;
+}
+
+.avatarUrl {
+  height: 40px;
+  width: 40px;
+  border-radius: 50px;
+  margin-right: 10px;
+}
